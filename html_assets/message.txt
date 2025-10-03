@@ -1,0 +1,9 @@
+<div id="message_box">
+    <div id="message_box_username_text">
+        [USER]
+    </div>
+    <br>
+    <div id="message_box_body_text">
+        [BODY]
+    </div>
+</div>
